@@ -24,6 +24,8 @@ Repositori ini mendokumentasikan sertifikasi dan lencana kompetensi (*digital ba
 
 ## Verifikasi Kredensial
 
+**Dompet Kredensial Resmi (Semua Sertifikat):** [Accredible Wallet — Nasykhariyanda Pratama](https://www.credential.net/profile/nasykhariyandapratama494050/wallet)
+
 Seluruh kredensial di atas diterbitkan secara resmi oleh **Yugabyte University** melalui **Accredible** dan dapat diverifikasi secara langsung:
 
 - [Practitioner: Introduction to YugabyteDB (ID: 203405527)](https://www.credential.net/c58460a9-10c5-43d8-8bec-127b6a2ca9cd)
