@@ -9,7 +9,6 @@ Repositori ini mendokumentasikan sertifikasi dan lencana kompetensi (*digital ba
 | Nama | Nasykhariyanda Pratama |
 | NIM | 205410181 |
 | Program Studi | Informatika, Universitas Teknologi Digital Indonesia |
-| Kelas | [ISI MANUAL] |
 | Mata Kuliah | Sistem Terdistribusi dan Terdesentralisasi |
 | Dompet Kredensial Resmi | [Accredible Wallet — Nasykhariyanda Pratama](https://www.credential.net/profile/nasykhariyandapratama494050/wallet) |
 
