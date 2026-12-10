@@ -21,7 +21,9 @@
 
 ## Sertifikat
 
-![Sertifikat Practitioner: Introduction to YugabyteDB](gambar/sertifikat.png)
+<p align="center">
+  <img src="gambar/sertifikat.png" alt="Sertifikat Practitioner: Introduction to YugabyteDB" width="300" />
+</p>
 
 ---
 

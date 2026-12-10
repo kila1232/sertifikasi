@@ -20,7 +20,9 @@
 
 ## Sertifikat
 
-![Sertifikat Migrate and Modernize with YugabyteDB Voyager](gambar/sertifikat.png)
+<p align="center">
+  <img src="gambar/sertifikat.png" alt="Sertifikat Migrate and Modernize with YugabyteDB Voyager" width="300" />
+</p>
 
 ---
 

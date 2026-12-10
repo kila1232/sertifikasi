@@ -20,7 +20,9 @@
 
 ## Sertifikat
 
-![Sertifikat Anywhere Administrator: xCluster Replication](gambar/sertifikat.png)
+<p align="center">
+  <img src="gambar/sertifikat.png" alt="Sertifikat Anywhere Administrator: xCluster Replication" width="300" />
+</p>
 
 ---
 

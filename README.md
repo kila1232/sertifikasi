@@ -36,11 +36,11 @@ Seluruh kredensial di atas diterbitkan secara resmi oleh **Yugabyte University**
 ## Galeri Sertifikat
 
 | 1. Introduction to YugabyteDB | 2. Introduction to Distributed SQL | 3. YBAO: Architecture Overview |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | [![Practitioner: Introduction to YugabyteDB](./01-practitioner-introduction-to-yugabytedb/gambar/sertifikat.png)](./01-practitioner-introduction-to-yugabytedb/README.md) | [![Practitioner: Introduction to Distributed SQL](./02-practitioner-introduction-to-distributed-sql/gambar/sertifikat.png)](./02-practitioner-introduction-to-distributed-sql/README.md) | [![Anywhere Administrator: Architecture Overview](./03-anywhere-administrator-architecture-overview/gambar/sertifikat.png)](./03-anywhere-administrator-architecture-overview/README.md) |
 
 | 4. YBAO: xCluster Replication | 5. YugabyteDB Voyager |
-| --- | --- |
+| :---: | :---: |
 | [![Anywhere Administrator: xCluster Replication](./04-anywhere-administrator-xcluster-replication/gambar/sertifikat.png)](./04-anywhere-administrator-xcluster-replication/README.md) | [![Migrate and Modernize with YugabyteDB Voyager](./05-migrate-and-modernize-with-yugabytedb-voyager/gambar/sertifikat.png)](./05-migrate-and-modernize-with-yugabytedb-voyager/README.md) |
 
 ## Struktur Repositori

@@ -20,7 +20,9 @@
 
 ## Sertifikat
 
-![Sertifikat Practitioner: Introduction to Distributed SQL](gambar/sertifikat.png)
+<p align="center">
+  <img src="gambar/sertifikat.png" alt="Sertifikat Practitioner: Introduction to Distributed SQL" width="300" />
+</p>
 
 ---
 

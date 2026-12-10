@@ -20,7 +20,9 @@
 
 ## Sertifikat
 
-![Sertifikat Anywhere Administrator: Architecture Overview](gambar/sertifikat.png)
+<p align="center">
+  <img src="gambar/sertifikat.png" alt="Sertifikat Anywhere Administrator: Architecture Overview" width="300" />
+</p>
 
 ---
 
